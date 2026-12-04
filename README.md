@@ -33,7 +33,7 @@
 ## Connect With Me
 
 - **GitHub:** https://github.com/shivamraj272008-alt
-- **LinkedIn:** Add your LinkedIn profile URL here.
+- **LinkedIn:**https://www.linkedin.com/in/shivam-raj-967841432/overlay/contact-info/
 - **Email:** shivamraj272008@gmail.com
 
 
